@@ -1,16 +1,62 @@
-# Signup_And_Signin_With_Validation_Task
+# AuthFormValidation
 
-A new Flutter application.
+> Sign-up and sign-in forms with client-side validation - strong passwords, email and phone checks - built with Flutter.
 
-## Getting Started
+![Flutter](https://img.shields.io/badge/Flutter-Dart%202-02569B)
+![Platform](https://img.shields.io/badge/Platform-Mobile-0175C2)
 
-This project is a starting point for a Flutter application.
+## What is it?
 
-A few resources to get you started if this is your first Flutter project:
+Sign-up and sign-in forms with strict client-side validation: a welcome screen, a registration form (name, email, phone, password, confirm password) and a sign-in form (email, password), each field checked before submit with error messages.
 
-- [Lab: Write your first Flutter app](https://flutter.dev/docs/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://flutter.dev/docs/cookbook)
+## Features
 
-For help getting started with Flutter, view our
-[online documentation](https://flutter.dev/docs), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Welcome screen with sign-in and register buttons
+- Sign-up form: full name, email, phone, password and confirm password
+- Sign-in form: email and password
+- Password show/hide toggle on both forms
+- Validation with error messages in a SnackBar
+- Success dialogs on valid submit
+
+## Validation rules
+
+| Field | Rule |
+|---|---|
+| Full name | Must not be empty |
+| Email | Must contain `@` and `.` |
+| Phone | 11-12 digits |
+| Password | 8+ characters with uppercase, lowercase, digit and a special character |
+| Confirm password | Must match the password |
+
+## Tech stack
+
+| Layer | Technology |
+|---|---|
+| Framework | Flutter (Dart 2, SDK `>=2.7.0 <3.0.0`) |
+| Dependencies | `cupertino_icons` 0.1.3 (only one) |
+
+## Getting started
+
+**Prerequisites:** Flutter (Dart 2 era).
+
+```bash
+git clone https://github.com/MuhammadGamalHamam/AuthFormValidation.git
+cd AuthFormValidation
+flutter pub get
+flutter run
+```
+
+## Project structure
+
+```
+lib/
+  main.dart         # Entry point, amber theme, home: WelcomePage
+  WelcomePage.dart  # Welcome screen (SOFCO LLC) with sign-in / register buttons
+  Signup.dart       # Registration form + manual validation
+  Signin.dart       # Sign-in form + manual validation
+assets/             # 4 tutorial screenshots (unused, not declared in pubspec.yaml)
+```
+
+---
+
+**Author:** Muhammad Gamal Hamam - Senior .NET Full-Stack Developer
